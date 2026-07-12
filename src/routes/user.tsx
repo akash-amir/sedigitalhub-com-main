@@ -17,7 +17,7 @@ import { Header } from "@/components/landing/Features";
 export const Route = createFileRoute("/user")({
   head: () => ({
     meta: [
-      { title: "User — SeDigitalHub" },
+      { title: "User — SEDigitalHub" },
       {
         name: "description",
         content:

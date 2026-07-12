@@ -13,7 +13,7 @@ import { PageCTA } from "@/components/site/PageCTA";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "SeDigitalHub | Digital Solutions & Professional Services" },
+      { title: "SEDigitalHub | Digital Solutions & Professional Services" },
       { name: "description", content: "SeDigitalHub empowers businesses with innovative digital solutions, professional services, and scalable technology to accelerate growth." },
       { property: "og:title", content: "SeDigitalHub | Digital Solutions & Professional Services" },
       { property: "og:description", content: "Empowering businesses with innovative digital solutions and scalable technology." },

@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import {
-  Headphones,
-  LineChart,
+  Globe,
+  Layout,
   Palette,
-  Rocket,
-  Settings2,
-  ShieldCheck,
+  Smartphone,
+  TrendingUp,
   Users2,
+  Youtube,
   Zap,
 } from "lucide-react";
 import { SiteShell } from "@/components/site/SiteShell";
@@ -36,46 +36,46 @@ export const Route = createFileRoute("/services")({
 
 const services = [
   {
-    icon: Rocket,
+    icon: Globe,
     tone: "brand",
-    title: "Platform onboarding",
-    desc: "White-glove setup in days, not months. We migrate your data, configure workflows, and train your team.",
-    points: ["Data migration & validation", "Workspace configuration", "Team training sessions"],
+    title: "Web Development",
+    desc: "Build modern, responsive, secure, and scalable websites using the latest technologies tailored to your business goals.",
+    points: ["Modern frameworks & technologies", "Responsive design", "SEO optimization"],
   },
   {
-    icon: LineChart,
+    icon: Smartphone,
     tone: "lime",
-    title: "Growth strategy",
-    desc: "Turn your analytics into action. We help you design funnels, cohorts, and experiments that compound.",
-    points: ["Funnel & cohort design", "A/B test frameworks", "Quarterly growth reviews"],
+    title: "Mobile Development",
+    desc: "Develop high-performance Android and iOS applications with intuitive user experiences and scalable architecture.",
+    points: ["Native & cross-platform apps", "Intuitive UX design", "Scalable architecture"],
   },
   {
-    icon: Settings2,
+    icon: Layout,
     tone: "sunny",
-    title: "Custom integrations",
-    desc: "Connect SeDigitalHub to your existing stack — CRMs, payment rails, data warehouses, and internal tools.",
-    points: ["500+ native connectors", "Custom API development", "Webhook orchestration"],
+    title: "Web Custom Solution",
+    desc: "Deliver custom-built web solutions including dashboards, management systems, SaaS platforms, and business automation tools.",
+    points: ["Custom dashboards", "Management systems", "SaaS platforms"],
+  },
+  {
+    icon: TrendingUp,
+    tone: "brand",
+    title: "Digital Marketing",
+    desc: "Grow your online presence through SEO, social media marketing, paid advertising, branding, and performance-driven campaigns.",
+    points: ["SEO optimization", "Social media marketing", "Paid advertising"],
   },
   {
     icon: Palette,
-    tone: "brand",
-    title: "Brand & experience",
-    desc: "Dashboards and customer-facing surfaces that feel unmistakably yours — on-brand, fast, and polished.",
-    points: ["Custom themes & layouts", "White-label options", "Design system alignment"],
-  },
-  {
-    icon: ShieldCheck,
     tone: "lime",
-    title: "Security & compliance",
-    desc: "Enterprise-grade security reviews, audit preparation, and compliance guidance — SOC 2, GDPR, HIPAA ready.",
-    points: ["Security assessments", "Audit log configuration", "Compliance playbooks"],
+    title: "User Interface Design",
+    desc: "Design clean, modern, user-focused interfaces that enhance usability, accessibility, and customer engagement.",
+    points: ["Modern UI design", "Accessibility focused", "Customer engagement"],
   },
   {
-    icon: Headphones,
+    icon: Youtube,
     tone: "sunny",
-    title: "Dedicated support",
-    desc: "A named Customer Success Manager, guaranteed response times, and a direct line when you need answers fast.",
-    points: ["24/7 priority support", "Dedicated CSM", "Quarterly business reviews"],
+    title: "YouTube Watch Time",
+    desc: "Help creators increase YouTube watch hours through strategic promotional campaigns designed to support channel growth.",
+    points: ["Strategic campaigns", "Channel growth support", "Watch time optimization"],
   },
 ];
 
@@ -109,11 +109,11 @@ function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Expert help when you need it —{" "}
-            <span className="text-gradient">from setup to scale.</span>
+            Comprehensive digital solutions for{" "}
+            <span className="text-gradient">modern businesses.</span>
           </>
         }
-        desc="SeDigitalHub isn't just a platform — it's a partner. Our services team helps you onboard faster, integrate smarter, and grow with confidence."
+        desc="From web and mobile development to digital marketing and UI design — we deliver end-to-end services tailored to your growth."
       />
 
       <section className="py-16 sm:py-24">

@@ -49,7 +49,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-subtle sm:text-[19px]">
-            SeDigitalHub gives creators, teams, and businesses everything they need to grow revenue —
+            SEDigitalHub gives creators, teams, and businesses everything they need to grow revenue —
             elegant dashboards, instant payouts, and analytics that actually make sense.
           </p>
 

@@ -13,7 +13,7 @@ export const Route = createFileRoute("/our-project")({
       {
         name: "description",
         content:
-          "Explore the SeDigitalHub platform — the digital infrastructure we're building to help ambitious teams grow without enterprise overhead.",
+          "Explore the SEDigitalHub platform — the digital infrastructure we're building to help ambitious teams grow without enterprise overhead.",
       },
       { property: "og:title", content: "Our Project — SeDigitalHub" },
       {

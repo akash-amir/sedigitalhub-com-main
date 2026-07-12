@@ -13,7 +13,7 @@ import { PageHero } from "@/components/site/PageHero";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — SeDigitalHub" },
+      { title: "Contact — SEDigitalHub" },
       { name: "description", content: "Talk to the SeDigitalHub team. Sales, support, or partnerships — we usually reply within a few hours." },
       { property: "og:title", content: "Contact — SeDigitalHub" },
       { property: "og:description", content: "We usually reply within a few hours." },
