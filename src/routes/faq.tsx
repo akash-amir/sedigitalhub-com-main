@@ -9,7 +9,7 @@ import { PageCTA } from "@/components/site/PageCTA";
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "FAQ — SeDigitalHub" },
+      { title: "FAQ — SEDigitalHub" },
       { name: "description", content: "Answers to the most common questions about SeDigitalHub — billing, security, plans, integrations, and support." },
       { property: "og:title", content: "FAQ — SeDigitalHub" },
       { property: "og:description", content: "Frequently asked questions about SeDigitalHub." },

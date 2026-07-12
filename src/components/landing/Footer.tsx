@@ -25,7 +25,7 @@ export function Footer() {
               <span className="grid size-8 place-items-center rounded-xl bg-brand-gradient text-white shadow-glow">
                 <Sparkles className="size-4" />
               </span>
-              SeDigitalHub
+              SEDigitalHub
             </a>
             <p className="mt-4 text-sm leading-relaxed text-subtle">
               The premium platform for creators, teams, and businesses to unlock their earning potential.
@@ -61,7 +61,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-border pt-6 text-xs text-subtle sm:flex-row">
-          <div>© {new Date().getFullYear()} SeDigitalHub Inc. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} SEDigitalHub Inc. All rights reserved.</div>
           <div className="flex items-center gap-5">
             <a href="#" className="hover:text-ink">Privacy</a>
             <a href="#" className="hover:text-ink">Terms</a>

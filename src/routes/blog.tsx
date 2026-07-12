@@ -9,7 +9,7 @@ import { Header } from "@/components/landing/Features";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "Blog — SeDigitalHub" },
+      { title: "Blog — SEDigitalHub" },
       {
         name: "description",
         content:
@@ -26,65 +26,65 @@ export const Route = createFileRoute("/blog")({
 });
 
 const categories = [
-  { icon: TrendingUp, label: "Growth", count: 12 },
-  { icon: BookOpen, label: "Product", count: 8 },
-  { icon: PenLine, label: "Playbooks", count: 15 },
+  { icon: TrendingUp, label: "Development", count: 12 },
+  { icon: BookOpen, label: "Design", count: 8 },
+  { icon: PenLine, label: "Marketing", count: 15 },
 ];
 
 const posts = [
   {
     grad: "from-brand to-brand-2",
-    category: "Growth",
-    title: "How Northwind doubled trial-to-paid in one quarter",
+    category: "Development",
+    title: "Why Every Business Needs a Professional Website",
     excerpt:
-      "A step-by-step look at the funnel experiments, cohort analysis, and onboarding tweaks that moved the needle — without adding headcount.",
+      "A professional website establishes credibility, reaches customers 24/7, and serves as the foundation for all digital marketing efforts in today's competitive landscape.",
     date: "Mar 18, 2026",
     read: "6 min read",
   },
   {
     grad: "from-brand-2 to-lime",
-    category: "Product",
-    title: "Introducing instant payouts across 40 countries",
+    category: "Development",
+    title: "Mobile App Development Trends in 2026",
     excerpt:
-      "Creators and partners shouldn't wait days to get paid. Here's how we built sub-5-minute transfers at scale — and what we learned along the way.",
+      "From AI-powered features to cross-platform frameworks, discover the mobile development trends shaping how businesses connect with customers on the go.",
     date: "Mar 4, 2026",
-    read: "4 min read",
-  },
-  {
-    grad: "from-sunny to-brand",
-    category: "Playbooks",
-    title: "The 5-minute onboarding playbook",
-    excerpt:
-      "From signup to first value in under five minutes. The templates, defaults, and guardrails we use to keep new teams moving from day one.",
-    date: "Feb 21, 2026",
-    read: "8 min read",
-  },
-  {
-    grad: "from-brand to-lime",
-    category: "Growth",
-    title: "Referral loops that actually compound",
-    excerpt:
-      "Most referral programs fizzle. We break down the mechanics behind programs that keep growing — shareable links, tracking, and rewards that feel fair.",
-    date: "Feb 8, 2026",
     read: "5 min read",
   },
   {
-    grad: "from-lime to-brand-2",
-    category: "Product",
-    title: "Why we shipped realtime collaboration last",
+    grad: "from-sunny to-brand",
+    category: "Development",
+    title: "Custom Web Solutions vs Off-the-Shelf Software",
     excerpt:
-      "Counterintuitive? Maybe. But building the sync engine first meant multiplayer editing felt instant when it finally launched.",
-    date: "Jan 29, 2026",
+      "Understanding when to invest in custom development versus choosing ready-made solutions can save time, money, and deliver better long-term results for your business.",
+    date: "Feb 21, 2026",
     read: "7 min read",
   },
   {
-    grad: "from-brand-2 to-sunny",
-    category: "Playbooks",
-    title: "Migrating off legacy dashboards without downtime",
+    grad: "from-brand to-lime",
+    category: "Marketing",
+    title: "Digital Marketing Strategies That Drive Business Growth",
     excerpt:
-      "Vertex moved 12,000 users in three weeks with zero customer-visible outages. The runbook we wish we'd had on day one.",
+      "Learn proven digital marketing tactics including SEO, content marketing, and paid advertising that help businesses attract qualified leads and increase revenue.",
+    date: "Feb 8, 2026",
+    read: "8 min read",
+  },
+  {
+    grad: "from-lime to-brand-2",
+    category: "Design",
+    title: "UI/UX Design Best Practices for Higher Conversions",
+    excerpt:
+      "Discover how user-centered design principles, intuitive navigation, and strategic visual hierarchy can significantly improve conversion rates and customer satisfaction.",
+    date: "Jan 29, 2026",
+    read: "6 min read",
+  },
+  {
+    grad: "from-brand-2 to-sunny",
+    category: "Marketing",
+    title: "How YouTube Watch Time Helps Grow Your Channel",
+    excerpt:
+      "Understanding YouTube's algorithm and watch time metrics is crucial for creators looking to monetize their content and build a sustainable audience.",
     date: "Jan 14, 2026",
-    read: "10 min read",
+    read: "5 min read",
   },
 ];
 

@@ -10,7 +10,7 @@ import { Header } from "@/components/landing/Features";
 export const Route = createFileRoute("/features")({
   head: () => ({
     meta: [
-      { title: "Features — SeDigitalHub" },
+      { title: "Features — SEDigitalHub" },
       { name: "description", content: "Explore the productivity, security, automation, analytics, and collaboration features that power SeDigitalHub." },
       { property: "og:title", content: "Features — SeDigitalHub" },
       { property: "og:description", content: "Every capability your team needs to move faster, ship safer, and grow smarter." },

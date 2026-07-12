@@ -6,19 +6,19 @@ import { Header } from "./Features";
 const items = [
   {
     quote: "SeDigitalHub replaced three tools overnight. It's the first dashboard my whole team actually opens every morning.",
-    name: "Olivia Rhye", role: "Head of Growth", company: "Northwind",
+    name: "Zeeshan Chaudary", role: "Head of Growth", company: "Northwind",
   },
   {
     quote: "We doubled paid conversions in a quarter. The analytics alone are worth it — it just happens to look gorgeous too.",
-    name: "Phoenix Baker", role: "Founder", company: "Vertex",
+    name: "Saood Shah", role: "Founder", company: "Vertex",
   },
   {
     quote: "Payouts land in minutes. Support answers in minutes. It's rare to find a product this considered.",
-    name: "Lana Steiner", role: "Creator Lead", company: "Aurora",
+    name: "Meerab Rashid", role: "Creator Lead", company: "Aurora",
   },
   {
     quote: "The onboarding was ridiculous. We were live before lunch. Every product should be this thoughtful.",
-    name: "Demi Wilkinson", role: "COO", company: "Helix",
+    name: "M. Hassan", role: "COO", company: "Helix",
   },
 ];
 
