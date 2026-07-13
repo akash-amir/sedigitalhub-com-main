@@ -50,14 +50,14 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a
-            href="#login"
+          <Link
+            to="/login"
             className="hidden px-4 py-2 text-sm font-medium text-foreground/80 transition hover:text-foreground md:block"
           >
             Login
-          </a>
+          </Link>
           <Link
-            to="/contact"
+            to="/signup"
             className="group relative hidden items-center gap-1.5 overflow-hidden rounded-full bg-brand-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-glow transition-transform duration-200 hover:scale-[1.03] active:scale-100 md:inline-flex"
           >
             Get Started
@@ -108,15 +108,15 @@ export function Navbar() {
                 </li>
               ))}
               <li className="mt-2 grid grid-cols-2 gap-2">
-                <a
-                  href="#login"
+                <Link
+                  to="/login"
                   onClick={() => setOpen(false)}
                   className="rounded-full border border-border px-4 py-2.5 text-center text-sm font-medium"
                 >
                   Login
-                </a>
+                </Link>
                 <Link
-                  to="/contact"
+                  to="/signup"
                   onClick={() => setOpen(false)}
                   className="rounded-full bg-brand-gradient px-4 py-2.5 text-center text-sm font-semibold text-white"
                 >
