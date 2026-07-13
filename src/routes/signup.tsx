@@ -9,7 +9,6 @@ import { MailCheck } from "lucide-react";
 import { AuthLayout } from "@/components/auth/AuthLayout";
 import { AuthCard } from "@/components/auth/AuthCard";
 import { PasswordInput } from "@/components/auth/PasswordInput";
-import { SocialLoginButton } from "@/components/auth/SocialLoginButton";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -309,13 +308,6 @@ function SignupPage() {
           >
             {isSubmitting ? "Creating your account…" : "Create Account"}
           </Button>
-
-          <div className="relative py-2 text-center text-xs text-subtle">
-            <span className="relative bg-transparent px-3">or</span>
-            <span className="absolute inset-x-0 top-1/2 -z-10 h-px bg-border" aria-hidden />
-          </div>
-
-          <SocialLoginButton />
         </form>
       </AuthCard>
     </AuthLayout>
