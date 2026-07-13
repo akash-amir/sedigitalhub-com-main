@@ -22,8 +22,15 @@ import { Route as FaqRouteImport } from './routes/faq'
 import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as BlogRouteImport } from './routes/blog'
+import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as DashboardIndexRouteImport } from './routes/dashboard.index'
+import { Route as DashboardWithdrawRouteImport } from './routes/dashboard.withdraw'
+import { Route as DashboardVideoWorkRouteImport } from './routes/dashboard.video-work'
+import { Route as DashboardProfileRouteImport } from './routes/dashboard.profile'
+import { Route as DashboardPlansRouteImport } from './routes/dashboard.plans'
+import { Route as DashboardEarningsRouteImport } from './routes/dashboard.earnings'
 
 const UserRoute = UserRouteImport.update({
   id: '/user',
@@ -90,6 +97,11 @@ const BlogRoute = BlogRouteImport.update({
   path: '/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
@@ -100,13 +112,44 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DashboardIndexRoute = DashboardIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardWithdrawRoute = DashboardWithdrawRouteImport.update({
+  id: '/withdraw',
+  path: '/withdraw',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardVideoWorkRoute = DashboardVideoWorkRouteImport.update({
+  id: '/video-work',
+  path: '/video-work',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardProfileRoute = DashboardProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardPlansRoute = DashboardPlansRouteImport.update({
+  id: '/plans',
+  path: '/plans',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardEarningsRoute = DashboardEarningsRouteImport.update({
+  id: '/earnings',
+  path: '/earnings',
+  getParentRoute: () => DashboardRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
-  '/dashboard': typeof DashboardRoute
+  '/dashboard': typeof DashboardRouteWithChildren
   '/faq': typeof FaqRoute
   '/features': typeof FeaturesRoute
   '/how-it-works': typeof HowItWorksRoute
@@ -117,13 +160,19 @@ export interface FileRoutesByFullPath {
   '/signup': typeof SignupRoute
   '/testimonials': typeof TestimonialsRoute
   '/user': typeof UserRoute
+  '/dashboard/earnings': typeof DashboardEarningsRoute
+  '/dashboard/plans': typeof DashboardPlansRoute
+  '/dashboard/profile': typeof DashboardProfileRoute
+  '/dashboard/video-work': typeof DashboardVideoWorkRoute
+  '/dashboard/withdraw': typeof DashboardWithdrawRoute
+  '/dashboard/': typeof DashboardIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
-  '/dashboard': typeof DashboardRoute
   '/faq': typeof FaqRoute
   '/features': typeof FeaturesRoute
   '/how-it-works': typeof HowItWorksRoute
@@ -134,14 +183,21 @@ export interface FileRoutesByTo {
   '/signup': typeof SignupRoute
   '/testimonials': typeof TestimonialsRoute
   '/user': typeof UserRoute
+  '/dashboard/earnings': typeof DashboardEarningsRoute
+  '/dashboard/plans': typeof DashboardPlansRoute
+  '/dashboard/profile': typeof DashboardProfileRoute
+  '/dashboard/video-work': typeof DashboardVideoWorkRoute
+  '/dashboard/withdraw': typeof DashboardWithdrawRoute
+  '/dashboard': typeof DashboardIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
-  '/dashboard': typeof DashboardRoute
+  '/dashboard': typeof DashboardRouteWithChildren
   '/faq': typeof FaqRoute
   '/features': typeof FeaturesRoute
   '/how-it-works': typeof HowItWorksRoute
@@ -152,12 +208,19 @@ export interface FileRoutesById {
   '/signup': typeof SignupRoute
   '/testimonials': typeof TestimonialsRoute
   '/user': typeof UserRoute
+  '/dashboard/earnings': typeof DashboardEarningsRoute
+  '/dashboard/plans': typeof DashboardPlansRoute
+  '/dashboard/profile': typeof DashboardProfileRoute
+  '/dashboard/video-work': typeof DashboardVideoWorkRoute
+  '/dashboard/withdraw': typeof DashboardWithdrawRoute
+  '/dashboard/': typeof DashboardIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/about'
+    | '/admin'
     | '/blog'
     | '/contact'
     | '/dashboard'
@@ -171,13 +234,19 @@ export interface FileRouteTypes {
     | '/signup'
     | '/testimonials'
     | '/user'
+    | '/dashboard/earnings'
+    | '/dashboard/plans'
+    | '/dashboard/profile'
+    | '/dashboard/video-work'
+    | '/dashboard/withdraw'
+    | '/dashboard/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
+    | '/admin'
     | '/blog'
     | '/contact'
-    | '/dashboard'
     | '/faq'
     | '/features'
     | '/how-it-works'
@@ -188,10 +257,17 @@ export interface FileRouteTypes {
     | '/signup'
     | '/testimonials'
     | '/user'
+    | '/dashboard/earnings'
+    | '/dashboard/plans'
+    | '/dashboard/profile'
+    | '/dashboard/video-work'
+    | '/dashboard/withdraw'
+    | '/dashboard'
   id:
     | '__root__'
     | '/'
     | '/about'
+    | '/admin'
     | '/blog'
     | '/contact'
     | '/dashboard'
@@ -205,14 +281,21 @@ export interface FileRouteTypes {
     | '/signup'
     | '/testimonials'
     | '/user'
+    | '/dashboard/earnings'
+    | '/dashboard/plans'
+    | '/dashboard/profile'
+    | '/dashboard/video-work'
+    | '/dashboard/withdraw'
+    | '/dashboard/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AdminRoute: typeof AdminRoute
   BlogRoute: typeof BlogRoute
   ContactRoute: typeof ContactRoute
-  DashboardRoute: typeof DashboardRoute
+  DashboardRoute: typeof DashboardRouteWithChildren
   FaqRoute: typeof FaqRoute
   FeaturesRoute: typeof FeaturesRoute
   HowItWorksRoute: typeof HowItWorksRoute
@@ -318,6 +401,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/about': {
       id: '/about'
       path: '/about'
@@ -332,15 +422,80 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dashboard/': {
+      id: '/dashboard/'
+      path: '/'
+      fullPath: '/dashboard/'
+      preLoaderRoute: typeof DashboardIndexRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/withdraw': {
+      id: '/dashboard/withdraw'
+      path: '/withdraw'
+      fullPath: '/dashboard/withdraw'
+      preLoaderRoute: typeof DashboardWithdrawRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/video-work': {
+      id: '/dashboard/video-work'
+      path: '/video-work'
+      fullPath: '/dashboard/video-work'
+      preLoaderRoute: typeof DashboardVideoWorkRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/profile': {
+      id: '/dashboard/profile'
+      path: '/profile'
+      fullPath: '/dashboard/profile'
+      preLoaderRoute: typeof DashboardProfileRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/plans': {
+      id: '/dashboard/plans'
+      path: '/plans'
+      fullPath: '/dashboard/plans'
+      preLoaderRoute: typeof DashboardPlansRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/earnings': {
+      id: '/dashboard/earnings'
+      path: '/earnings'
+      fullPath: '/dashboard/earnings'
+      preLoaderRoute: typeof DashboardEarningsRouteImport
+      parentRoute: typeof DashboardRoute
+    }
   }
 }
+
+interface DashboardRouteChildren {
+  DashboardEarningsRoute: typeof DashboardEarningsRoute
+  DashboardPlansRoute: typeof DashboardPlansRoute
+  DashboardProfileRoute: typeof DashboardProfileRoute
+  DashboardVideoWorkRoute: typeof DashboardVideoWorkRoute
+  DashboardWithdrawRoute: typeof DashboardWithdrawRoute
+  DashboardIndexRoute: typeof DashboardIndexRoute
+}
+
+const DashboardRouteChildren: DashboardRouteChildren = {
+  DashboardEarningsRoute: DashboardEarningsRoute,
+  DashboardPlansRoute: DashboardPlansRoute,
+  DashboardProfileRoute: DashboardProfileRoute,
+  DashboardVideoWorkRoute: DashboardVideoWorkRoute,
+  DashboardWithdrawRoute: DashboardWithdrawRoute,
+  DashboardIndexRoute: DashboardIndexRoute,
+}
+
+const DashboardRouteWithChildren = DashboardRoute._addFileChildren(
+  DashboardRouteChildren,
+)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AdminRoute: AdminRoute,
   BlogRoute: BlogRoute,
   ContactRoute: ContactRoute,
-  DashboardRoute: DashboardRoute,
+  DashboardRoute: DashboardRouteWithChildren,
   FaqRoute: FaqRoute,
   FeaturesRoute: FeaturesRoute,
   HowItWorksRoute: HowItWorksRoute,

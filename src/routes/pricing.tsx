@@ -47,7 +47,7 @@ function PricingPage() {
           <Header eyebrow="Compare plans" title="Everything, side-by-side." />
           <div className="mt-12 overflow-hidden rounded-3xl border border-border bg-card shadow-card">
             <div className="grid grid-cols-4 gap-2 border-b border-border bg-surface/60 px-4 py-4 text-sm font-semibold text-ink sm:px-6">
-              <div>Feature</div><div className="text-center">Starter</div><div className="text-center">Professional</div><div className="text-center">Enterprise</div>
+              <div>Feature</div><div className="text-center">Starter</div><div className="text-center">Student Plan</div><div className="text-center">Premium Plan</div>
             </div>
             {rows.map((r) => (
               <div key={r.label} className="grid grid-cols-4 gap-2 border-b border-border px-4 py-4 text-sm last:border-0 sm:px-6">

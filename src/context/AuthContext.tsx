@@ -72,6 +72,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (userId) {
       const profile: ProfileInsert = {
         id: userId,
+        email: input.email,
         full_name: input.fullName,
         phone: input.phone,
         country: input.country,
