@@ -6,9 +6,6 @@ import type { ReactNode } from "react";
 type Benefit = { icon: typeof Sparkles; label: string };
 
 const defaultBenefits: Benefit[] = [
-  { icon: Zap, label: "Launch your workspace in minutes, not days" },
-  { icon: ShieldCheck, label: "Enterprise-grade security on every account" },
-  { icon: Users, label: "Trusted by 5,000+ growing teams" },
 ];
 
 export function AuthLayout({
