@@ -12,4 +12,15 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Replit's container has no IPv6 support, so the upstream default of
+  // host "::" (IPv6 any) fails with EAFNOSUPPORT. Bind to 0.0.0.0:5000 and
+  // allow the Replit iframe proxy host instead.
+  vite: {
+    server: {
+      host: "0.0.0.0",
+      port: 5000,
+      strictPort: true,
+      allowedHosts: true,
+    },
+  },
 });

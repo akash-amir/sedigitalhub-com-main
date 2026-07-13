@@ -1,0 +1,1 @@
+- [Lovable vite-tanstack-config on Replit](lovable-vite-tanstack-config.md) — its default dev server binds IPv6 "::" which fails on Replit; override via `vite.server` in defineConfig.
